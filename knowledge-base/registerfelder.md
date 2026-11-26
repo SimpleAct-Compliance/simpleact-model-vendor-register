@@ -14,7 +14,7 @@ Die Prüffrage für jedes Feld lautet deshalb: *Steht diese Angabe später in ei
 |---|---|
 | Anbieter | |
 | Produkt | Anbieter haben mehrere Produkte mit unterschiedlichen Zusagen |
-| **Tarif** | Zusagen unterscheiden sich pro Tarif — der wichtigste und meistvergessene Eintrag |
+| **Tarif** | Zusagen unterscheiden sich pro Tarif – der wichtigste und meistvergessene Eintrag |
 | Kategorie | Basismodell / API-Dienst / eingebettete Komponente / Datenlieferant |
 | Modell und Version | ohne sie ist nach einem Vorfall nicht rekonstruierbar, womit gearbeitet wurde |
 
@@ -64,7 +64,7 @@ Ein jährlicher Zyklus ist üblich und reicht für stabile Anbieter. Zusätzlich
 - Der Anbieter ändert Bedingungen, Tarifstruktur oder Unterauftragsverarbeiter
 - Ein Modell- oder Versionswechsel wird bekannt
 - Ein Vorfall betrifft diesen Anbieter
-- Die eigene Nutzung ändert sich wesentlich — neue Datenkategorien, neue Zwecke
+- Die eigene Nutzung ändert sich wesentlich – neue Datenkategorien, neue Zwecke
 - Die Rechtslage ändert sich
 
 Der zweite Punkt ist der, der ohne technische Unterstützung nicht auffällt. Wer die Modellversion nicht mitprotokolliert, erfährt vom Wechsel erst, wenn sich das Verhalten ändert.

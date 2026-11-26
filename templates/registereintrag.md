@@ -55,7 +55,7 @@ Ein Eintrag je Anbieter **und Tarif**. Unterschiedliche Tarife desselben Anbiete
 |---|---|
 | Datenkategorien | |
 | Besondere Kategorien (Art. 9)? | ja / nein |
-| Drittlandtransfer | ja / nein — Grundlage: ______ |
+| Drittlandtransfer | ja / nein – Grundlage: ______ |
 | Aufbewahrung beim Anbieter | |
 
 ## Verknüpfungen
@@ -73,7 +73,7 @@ Ein Eintrag je Anbieter **und Tarif**. Unterschiedliche Tarife desselben Anbiete
 | Verantwortlich (Person) | |
 | Letzte Bewertung | |
 | Nächste Prüfung | |
-| Änderungshinweise abonniert? | ja / nein — wo laufen sie auf: ______ |
+| Änderungshinweise abonniert? | ja / nein – wo laufen sie auf: ______ |
 | Testsatz vorhanden? | ja / nein |
 
 ## Änderungsverlauf
@@ -84,4 +84,4 @@ Ein Eintrag je Anbieter **und Tarif**. Unterschiedliche Tarife desselben Anbiete
 
 ---
 
-MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand September 2026
+MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand November 2026

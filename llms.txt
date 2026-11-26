@@ -1,8 +1,8 @@
-# SimpleAct — Modell- und Anbieterregister
+# SimpleAct – Modell- und Anbieterregister
 
-> Register für KI-Anbieter, Basismodelle und eingebettete Komponenten, samt der Beschaffungsfragen, die vor Vertragsschluss gehören. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland — https://simpleact.de
+> Register für KI-Anbieter, Basismodelle und eingebettete Komponenten, samt der Beschaffungsfragen, die vor Vertragsschluss gehören. Herausgeber: SimpleAct UG (haftungsbeschränkt), Recklinghausen, Deutschland – https://simpleact.de
 
-Kernaussagen: Ein Eintrag je Anbieter **und Tarif**, weil Zusagen sich pro Tarif unterscheiden. Drei Rollen getrennt führen — KI-Anbieter nach AI Act, Auftragsverarbeiter nach Art. 28 DSGVO, Empfänger für eigene Zwecke. Zu jeder Anbieterzusage gehört eine Fundstelle, nicht nur ein Ja.
+Kernaussagen: Ein Eintrag je Anbieter **und Tarif**, weil Zusagen sich pro Tarif unterscheiden. Drei Rollen getrennt führen – KI-Anbieter nach AI Act, Auftragsverarbeiter nach Art. 28 DSGVO, Empfänger für eigene Zwecke. Zu jeder Anbieterzusage gehört eine Fundstelle, nicht nur ein Ja.
 
 ## Wissensbasis
 
@@ -15,4 +15,4 @@ Kernaussagen: Ein Eintrag je Anbieter **und Tarif**, weil Zusagen sich pro Tarif
 - [Registereintrag](templates/registereintrag.md)
 - [Anbieterfragebogen](templates/anbieterfragebogen.md) mit Fundstellenspalte je Antwort
 
-Keine Rechtsberatung. Stand: September 2026. Lizenz: MIT.
+Keine Rechtsberatung. Stand: November 2026. Lizenz: MIT.

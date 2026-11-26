@@ -1,6 +1,6 @@
 # Modell- und Anbieterregister
 
-**Wer liefert die KI, die bei euch entscheidet — und was hat er zugesagt?** Ein Register für KI-Anbieter, Basismodelle und eingebettete Komponenten, samt der Fragen, die vor dem Vertrag gestellt gehören.
+**Wer liefert die KI, die bei euch entscheidet – und was hat er zugesagt?** Ein Register für KI-Anbieter, Basismodelle und eingebettete Komponenten, samt der Fragen, die vor dem Vertrag gestellt gehören.
 
 *A register for AI vendors, foundation models and embedded components, with the procurement questions that belong before the contract.*
 
@@ -26,17 +26,17 @@ Das Anbieterregister beantwortet drei Fragen, die im Prüfungsfall gestellt werd
 | **Datenlieferant** | Trainings- oder Anreicherungsdaten | Herkunft, Rechtegrundlage, Qualität |
 | **Sonstige** | alles, was nicht passt | |
 
-Die dritte Kategorie ist die gefährlichste, weil sie niemand beantragt hat. Ein CRM bekommt eine Zusammenfassungsfunktion, ein Bewerbungstool eine Vorsortierung — und plötzlich verarbeitet ein KI-System Bewerberdaten, ohne dass ein Projekt dazu existiert.
+Die dritte Kategorie ist die gefährlichste, weil sie niemand beantragt hat. Ein CRM bekommt eine Zusammenfassungsfunktion, ein Bewerbungstool eine Vorsortierung – und plötzlich verarbeitet ein KI-System Bewerberdaten, ohne dass ein Projekt dazu existiert.
 
 ## Drei Rollen, die man auseinanderhalten muss
 
 Ein und derselbe Anbieter kann gleichzeitig sein:
 
-- **KI-Anbieter** im Sinne des AI Act — er stellt das System bereit
-- **Auftragsverarbeiter** im Sinne der DSGVO — er verarbeitet Daten in eurem Auftrag
-- **Empfänger** — er bekommt Daten für eigene Zwecke
+- **KI-Anbieter** im Sinne des AI Act – er stellt das System bereit
+- **Auftragsverarbeiter** im Sinne der DSGVO – er verarbeitet Daten in eurem Auftrag
+- **Empfänger** – er bekommt Daten für eigene Zwecke
 
-Die drei lösen unterschiedliche Pflichten aus und werden im Register getrennt gekennzeichnet. Wer sie vermengt, hat im Zweifel einen AVV für eine Weitergabe, die keine Auftragsverarbeitung ist — oder umgekehrt.
+Die drei lösen unterschiedliche Pflichten aus und werden im Register getrennt gekennzeichnet. Wer sie vermengt, hat im Zweifel einen AVV für eine Weitergabe, die keine Auftragsverarbeitung ist – oder umgekehrt.
 
 ## Inhalt
 
@@ -50,7 +50,7 @@ Die drei lösen unterschiedliche Pflichten aus und werden im Register getrennt g
 
 ## Verwandtes Verzeichnis
 
-Für die Frage, was einzelne Anbieter **tatsächlich** pro Tarif zusagen — Auftragsverarbeitung, Trainingsnutzung, Verarbeitungsort, Unterauftragsverarbeiter — führt SimpleAct ein öffentliches Register mit Quelle und Prüfdatum je Angabe: **[actcomp.de](https://actcomp.de)**
+Für die Frage, was einzelne Anbieter **tatsächlich** pro Tarif zusagen – Auftragsverarbeitung, Trainingsnutzung, Verarbeitungsort, Unterauftragsverarbeiter – führt SimpleAct ein öffentliches Register mit Quelle und Prüfdatum je Angabe: **[actcomp.de](https://actcomp.de)**
 
 ## In Software umsetzen
 
@@ -58,4 +58,4 @@ Für die Frage, was einzelne Anbieter **tatsächlich** pro Tarif zusagen — Auf
 
 ## Stand und Lizenz
 
-Zuletzt aktualisiert: 2026-09-28 · MIT — frei nutzbar, auch kommerziell. Keine Rechtsberatung.
+Zuletzt aktualisiert: 2026-11-26 · MIT – frei nutzbar, auch kommerziell. Keine Rechtsberatung.

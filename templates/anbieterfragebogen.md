@@ -1,6 +1,6 @@
 # Vorlage: Anbieterfragebogen KI
 
-Zum Versenden an Anbieter vor Vertragsschluss. **Zu jeder Antwort gehört eine Fundstelle** — Dokument und Abschnitt, nicht nur ein Ja.
+Zum Versenden an Anbieter vor Vertragsschluss. **Zu jeder Antwort gehört eine Fundstelle** – Dokument und Abschnitt, nicht nur ein Ja.
 
 ---
 
@@ -16,7 +16,7 @@ Zum Versenden an Anbieter vor Vertragsschluss. **Zu jeder Antwort gehört eine F
 | A1 | Sind Sie Anbieter eines KI-Systems im Sinne der VO (EU) 2024/1689? | | |
 | A2 | Welche Risikoklasse hat das System, und worauf stützt sich diese Einstufung? | | |
 | A3 | Handelt es sich um ein KI-Modell mit allgemeinem Verwendungszweck? | | |
-| A4 | Welche Zweckbestimmung ist vorgesehen — und welche Verwendungen sind ausdrücklich ausgeschlossen? | | |
+| A4 | Welche Zweckbestimmung ist vorgesehen – und welche Verwendungen sind ausdrücklich ausgeschlossen? | | |
 | A5 | Unter welchen Umständen würde der Kunde durch seinen Einsatz selbst zum Anbieter? | | |
 
 ## B. Modell und Änderungen
@@ -33,7 +33,7 @@ Zum Versenden an Anbieter vor Vertragsschluss. **Zu jeder Antwort gehört eine F
 | # | Frage | Antwort | Fundstelle |
 |---|---|---|---|
 | C1 | Werden Eingaben des Kunden zum Training verwendet? | | |
-| C2 | Falls ja: standardmäßig oder nur bei Zustimmung — und gilt das für **diesen Tarif**? | | |
+| C2 | Falls ja: standardmäßig oder nur bei Zustimmung – und gilt das für **diesen Tarif**? | | |
 | C3 | Wo werden Daten verarbeitet und gespeichert? | | |
 | C4 | Welche Unterauftragsverarbeiter sind beteiligt? | | |
 | C5 | Wie lange werden Eingaben und Ausgaben aufbewahrt? | | |
@@ -74,4 +74,4 @@ Zum Versenden an Anbieter vor Vertragsschluss. **Zu jeder Antwort gehört eine F
 
 ---
 
-MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand September 2026
+MIT-Lizenz, frei verwendbar. Keine Rechtsberatung. Vorlage von [SimpleAct](https://simpleact.de) · Stand November 2026

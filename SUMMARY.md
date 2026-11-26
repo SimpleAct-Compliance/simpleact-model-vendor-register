@@ -2,18 +2,18 @@
 
 ## Einstieg
 
-- [README](./README.md) — die drei Fragen, fünf Anbieterkategorien, drei Rollen
+- [README](./README.md) – die drei Fragen, fünf Anbieterkategorien, drei Rollen
 
 ## Wissensbasis
 
-- [Was ins Register gehört](./knowledge-base/registerfelder.md) — Felder, Rollen, Einstufung, Prüfzyklus, Verbindung zu den anderen Registern
-- [Fragen vor dem Vertrag](./knowledge-base/beschaffung.md) — was ein Anbieter liefern können muss, der Fundstellen-Test, was tun wenn er nicht liefert
-- [Wenn der Anbieter etwas ändert](./knowledge-base/anbieteraenderungen.md) — stille Änderungen erkennen, Testsatz, vertragliche Vorsorge
+- [Was ins Register gehört](./knowledge-base/registerfelder.md) – Felder, Rollen, Einstufung, Prüfzyklus, Verbindung zu den anderen Registern
+- [Fragen vor dem Vertrag](./knowledge-base/beschaffung.md) – was ein Anbieter liefern können muss, der Fundstellen-Test, was tun wenn er nicht liefert
+- [Wenn der Anbieter etwas ändert](./knowledge-base/anbieteraenderungen.md) – stille Änderungen erkennen, Testsatz, vertragliche Vorsorge
 
 ## Vorlagen
 
-- [Registereintrag](./templates/registereintrag.md) — ein Eintrag je Anbieter **und Tarif**
-- [Anbieterfragebogen](./templates/anbieterfragebogen.md) — zum Versenden vor Vertragsschluss
+- [Registereintrag](./templates/registereintrag.md) – ein Eintrag je Anbieter **und Tarif**
+- [Anbieterfragebogen](./templates/anbieterfragebogen.md) – zum Versenden vor Vertragsschluss
 
 ## Verwandtes
 

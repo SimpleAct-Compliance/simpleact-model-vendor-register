@@ -4,19 +4,19 @@
 
 Nach Vertragsschluss hat man keine Verhandlungsposition mehr. Wer erst bei der Risikoeinstufung merkt, dass der Anbieter keine Angaben zum Verarbeitungsort macht, steht vor der Wahl zwischen einer unbelegbaren Dokumentation und einem Anbieterwechsel.
 
-Die folgenden Fragen sind kein Fragebogen um seiner selbst willen. Jede einzelne entspricht einer Angabe, die später in der eigenen Dokumentation stehen muss — und die man ohne den Anbieter nicht beschaffen kann.
+Die folgenden Fragen sind kein Fragebogen um seiner selbst willen. Jede einzelne entspricht einer Angabe, die später in der eigenen Dokumentation stehen muss – und die man ohne den Anbieter nicht beschaffen kann.
 
 ## Was ein Anbieter liefern können muss
 
 **Zweckbestimmung und Grenzen.** Wofür ist das System gedacht, und wofür ausdrücklich nicht? Art. 13 verlangt eine Gebrauchsanweisung, die das benennt. Ein Anbieter, der jede Verwendung für möglich hält, verschiebt die Verantwortung auf euch.
 
-**Rolle nach dem AI Act.** Ist der Anbieter Anbieter im Sinne der Verordnung? Und werdet **ihr** durch euren Einsatz womöglich selbst zum Anbieter — etwa durch eigenes Feintuning, durch Vertrieb unter eigenem Namen oder durch eine wesentliche Änderung der Zweckbestimmung? Diese Frage entscheidet über den gesamten Pflichtenkatalog und wird regelmäßig zu spät gestellt.
+**Rolle nach dem AI Act.** Ist der Anbieter Anbieter im Sinne der Verordnung? Und werdet **ihr** durch euren Einsatz womöglich selbst zum Anbieter – etwa durch eigenes Feintuning, durch Vertrieb unter eigenem Namen oder durch eine wesentliche Änderung der Zweckbestimmung? Diese Frage entscheidet über den gesamten Pflichtenkatalog und wird regelmäßig zu spät gestellt.
 
 **Risikoklasse und Begründung.** Nicht nur die Einstufung, sondern warum. Eine Einstufung ohne Begründung ist im Prüfungsfall wertlos.
 
 **Modell und Version.** Welches Modell liegt zugrunde, in welcher Version, und wie erfahrt ihr von einem Wechsel? Ohne diese Angabe lässt sich nach einem Vorfall nicht rekonstruieren, womit gearbeitet wurde.
 
-**Trainingsnutzung.** Werden eure Eingaben zum Training verwendet? Standardmäßig oder nur auf Widerspruch? Gilt die Zusage für alle Tarife — oder nur für den teuersten?
+**Trainingsnutzung.** Werden eure Eingaben zum Training verwendet? Standardmäßig oder nur auf Widerspruch? Gilt die Zusage für alle Tarife – oder nur für den teuersten?
 
 **Verarbeitungsort und Unterauftragsverarbeiter.** Wo werden Daten verarbeitet, welche Dienstleister hängen dahinter, und wie wird über Änderungen informiert?
 
@@ -40,11 +40,11 @@ Dasselbe gilt für Tarife: Viele Zusagen gelten nur ab einer bestimmten Vertrags
 
 Das kommt vor, gerade bei großen Anbietern mit Standardbedingungen. Dann gibt es drei ehrliche Wege:
 
-1. **Risiko dokumentieren und tragen** — mit Begründung, warum es vertretbar ist, und mit einer Kompensationsmaßnahme. Etwa: keine besonderen Kategorien in dieses System, engere menschliche Aufsicht.
+1. **Risiko dokumentieren und tragen** – mit Begründung, warum es vertretbar ist, und mit einer Kompensationsmaßnahme. Etwa: keine besonderen Kategorien in dieses System, engere menschliche Aufsicht.
 2. **Einsatz einschränken**, bis die Angabe vorliegt.
 3. **Anbieter wechseln.**
 
-Was nicht geht: die Lücke offenlassen und hoffen. Eine fehlende Anbieterangabe wird im Prüfungsfall zur eigenen Dokumentationslücke — die Verantwortung für den Einsatz bleibt bei euch.
+Was nicht geht: die Lücke offenlassen und hoffen. Eine fehlende Anbieterangabe wird im Prüfungsfall zur eigenen Dokumentationslücke – die Verantwortung für den Einsatz bleibt bei euch.
 
 ## In den Vertrag gehört
 
